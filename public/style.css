@@ -1,0 +1,88 @@
+  body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .main-container {
+            width: 80%;
+            max-width: 500px;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0px 0px 11px 4px rgba(0,0,0,0.25);
+            background: linear-gradient(to right, #8f94fb, #c84e4e);
+            color: #fff;
+            text-align: center;
+        }
+
+        .main-container h1 {
+            margin-bottom: 30px;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 10px;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        form input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 20px;
+            border: 2px solid #8f94fb;
+            box-shadow: 0px 0px 11px 4px rgba(0, 0, 0, 0.25);
+            font-size: 16px;
+        }
+
+        form button {
+            background-color: #fff;
+            color: #8f94fb;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+
+        form button:hover {
+            border: 2px solid #8f94fb;
+        }
+
+        #short-url-container {
+            margin-top: 20px;
+        }
+
+        #short-url-container p {
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        #short-url {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        #short-url a {
+            word-wrap: break-word;
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        #copy-btn {
+            background-color: #fff;
+            color: #8f94fb;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 10px;
+            font-size: 18px;
+        }
